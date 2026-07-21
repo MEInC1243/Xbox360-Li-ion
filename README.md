@@ -20,6 +20,8 @@ If u have a temperature sensor - leave it and tape it to centre of battery
 
 To connect batteries use resistance welding and leave some slack in the wire at the top. Else - your battery pack dont cover
 
+Assembly battery pack
+
 ##Cable part
 
 Remove the usb connector and leds from TP4056 board
@@ -42,4 +44,7 @@ Then solder TP4056 to led as shown
 
 Then solser it all as shown
 
+<img width="988" height="809" alt="image" src="https://github.com/user-attachments/assets/e4b99f64-33c9-44d0-a0bb-3c4da6e4151e" />
+
+Assembly cable
 
