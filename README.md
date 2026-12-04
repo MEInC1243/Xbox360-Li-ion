@@ -38,8 +38,6 @@ You need to desolder any components are connecter to VBat (Leave the pin unconne
 
 Then cut connected to LED copper traces
 
-😭
-
 Then solder TP4056 to led as shown
 
 <img width="959" height="781" alt="image" src="https://github.com/user-attachments/assets/66da79b3-5187-4497-94ba-f06f709b11a8" />
